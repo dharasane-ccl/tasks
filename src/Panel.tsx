@@ -1,20 +1,16 @@
-import { text } from "stream/consumers";
 import "./App.css";
-
 type Post = {
   id: number;
   title: string;
   body: string;
 };
-
 type PanelProps = {
   post: Post | null;
-  onClose: () => void;  // ✅ function to close panel
+  onClose: () => void;  
 };
 
 export default function Panel({ post, onClose }: PanelProps) {
-  if (!post) return null; // ✅ Don't show panel if no post selected
-
+  if (!post) return null; 
   return (
     <div className="panel">
       <div className="panel-header">

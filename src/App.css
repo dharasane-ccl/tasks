@@ -1,4 +1,4 @@
-.add {
+.add{
   background: rgba(0, 128, 0, 0.664);
   color: white;
   border: none;
@@ -7,48 +7,38 @@
   width: 50px;
   margin-top: 10px;
 }
-
 .add:hover {
   background-color: rgba(0, 128, 0, 0.911);
 }
-.title,
-.body,
-.add{
-  margin-top: 10px;
-}
 
-.title,
-.body,
-.search,
-.add
-{
-
+.top-bar {
   display: flex;
+  align-items: center;
+  margin-top: 70px;
   margin-left: 10%;
-  padding: 3px;
 }
 
+.search,
+.add{
+  padding: 5px;
+  margin: 0; 
+}
 .list {
-  
   width: 80%;        
   margin: 20px auto; 
   border-collapse: collapse;
  
 }
-
 .list th,
 .list td {
   border: 1px solid #ccc;
   padding: 6px 10px;  
   text-align: center;
 }
-
-
 .list th {
   background: #f0f0f0;
   font-weight: bold;
 }
-
 .btn {
   background: rgba(65, 105, 225, 0.945);
   color: white;
@@ -57,12 +47,11 @@
   padding: 5px;
   width: 50px;
   margin-top: 10px;
-}
 
+}
 .btn:hover {
   background-color: rgba(0, 0, 255, 0.726);
 }
-
 .delete {
   background: rgba(255, 0, 0, 0.658);
   color: white;
@@ -72,13 +61,13 @@
   width: 50px;
   margin-top: 10px;
 }
-
 .delete:hover {
   background-color: red;
 }
  .h1 {
-  /* position: fixed;
-  width: 100%; */
+  position: fixed;
+  top: 0;
+  width: 100%;
   margin-top: 0;
   padding: 10px;
   background-color: white;
@@ -87,9 +76,9 @@
 .panel { 
   position: fixed;
   right: 0;
-  top: 20%;
+  top: 0;
   width: 300px;
-  height: 50%;
+  height: 100%;
   background: gainsboro;
   border-left: 2px solid #cccccc9f;
   padding: 20px;
@@ -97,13 +86,11 @@
   transition: transform 0.3s ease-in-out;
   text-align: center;
 }
-
 .panel-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-
 .close {
   background: none;
   border: none;
@@ -117,18 +104,17 @@
 .close:hover{
   background: rgba(255, 0, 0, 0.336);
 }
-
 .update{
-  background: rgba(0, 0, 255, 0.664);
+background: rgba(65, 105, 225, 0.945);
    color: white;
   border: none;
   border-radius: 3px;
   padding: 5px;
-  width: 100px;
+  width: 50px;
   margin-top: 10px;
 }
 .update:hover{
-  background: steelblue;
+    background-color: rgba(0, 0, 255, 0.726);
 }
 .confirm-overlay {
   position: fixed;
@@ -142,7 +128,6 @@
   align-items: center;
   z-index: 1000; 
 }
-
 .confirm-box {
   background: white;
   padding: 20px 30px;
@@ -151,3 +136,57 @@
   text-align: center;
   min-width: 280px;
 }
+.overlay {
+  position: fixed;
+  inset: 0; 
+  background: rgba(0 0 0 / 0.5); 
+  display: grid;
+  place-items: center; 
+}
+.card {
+  background: #fff;
+  padding: 1.25rem; 
+  border-radius: .625rem; 
+  width: min(90%, 350px); 
+}
+.card input,
+.card textarea {
+  width: 90%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: .375rem; 
+}
+.actions {
+  display: flex;
+   gap: .5rem; 
+   justify-content: center;
+  margin-top: .625rem;
+}
+.add {
+display: flex;
+width: 65px;
+padding: 5px;
+text-align: center;
+}
+.btn.cancel {
+  background: #e74c3c;
+  color: #fff;
+}
+.cancel{
+  background:rgba(255, 0, 0, 0.589);color: white;
+padding: 3px;
+width: 50px;
+height: 25px;
+border-radius: 5px;border: none;
+margin-left: 10px;
+}
+.cancel:hover{
+ background: rgba(255, 0, 0, 0.842);
+}
+.error{
+  color: rgba(255, 0, 0, 0.863);
+
+}
+
+

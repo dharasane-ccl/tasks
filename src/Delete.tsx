@@ -4,7 +4,6 @@ type DeleteProps = {
   postId: number;
   onDelete: (id: number) => void;
 };
-
 export default function DeletePost({ postId, onDelete }: DeleteProps) {
   const [showConfirm, setShowConfirm] = useState(false);
 
@@ -45,25 +44,5 @@ export default function DeletePost({ postId, onDelete }: DeleteProps) {
     </div>
   )}
 </div>
-
-    // <div className="message">
-    //   {!showConfirm ? (
-    //     <button className="delete" onClick={handleDeleteClick}>
-    //       Delete
-    //     </button>
-    //   ) : (
-    //     <div
-    //     >
-    //       <p>Are you sure you want to delete?</p>
-    //       <button 
-    //         onClick={confirmDelete}
-    //         style={{ marginRight: "10px", background: "red", color: "white" }}
-    //       >
-    //         Yes
-    //       </button>
-    //       <button onClick={cancelDelete}>No</button>
-    //     </div>
-    //   )}
-    // </div>
   );
 }
