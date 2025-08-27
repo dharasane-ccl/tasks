@@ -8,7 +8,6 @@ type PanelProps = {
   post: Post | null;
   onClose: () => void;  
 };
-
 export default function Panel({ post, onClose }: PanelProps) {
   if (!post) return null; 
   return (
@@ -17,7 +16,6 @@ export default function Panel({ post, onClose }: PanelProps) {
         <h2>Post Details</h2>
         <button className="close" onClick={onClose}>Close</button>
       </div>
-
       <p><b>ID:</b> {post.id}</p>
       <p><b>Title:</b> {post.title}</p>
       <p><b>Body:</b> {post.body}</p>

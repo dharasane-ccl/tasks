@@ -6,20 +6,16 @@ type DeleteProps = {
 };
 export default function DeletePost({ postId, onDelete }: DeleteProps) {
   const [showConfirm, setShowConfirm] = useState(false);
-
   const handleDeleteClick = () => {
     setShowConfirm(true); 
   };
-
   const confirmDelete = () => {
     onDelete(postId);
     setShowConfirm(false);
   };
-
   const cancelDelete = () => {
     setShowConfirm(false);
   };
-
   return (
     <div className="message">
   {!showConfirm ? (
